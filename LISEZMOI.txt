@@ -1,0 +1,98 @@
+PLACE2BE SUR TON TÉLÉPHONE ANDROID — INSTALLATION ET UTILISATION
+==================================================================
+
+Ce dossier est l'appli téléphone de Place2BE. C'est une « appli web installable » : on la dépose une fois en ligne
+(gratuitement), puis on l'installe depuis Chrome sur le téléphone. Elle a alors son icône, s'ouvre en plein écran et
+fonctionne même sans Internet.
+
+Rien de personnel n'est mis en ligne : ce dossier ne contient que l'inventaire des pays, les cartes et les drapeaux.
+Tes voyages restent sur ton téléphone et sur ton PC, et passent de l'un à l'autre par le fichier de synchronisation.
+
+
+ÉTAPE 1 — METTRE L'APPLI EN LIGNE (une seule fois, sur le PC, environ 10 minutes)
+---------------------------------------------------------------------------------
+On utilise GitHub Pages, gratuit et sans publicité.
+
+ 1. Va sur https://github.com et crée un compte gratuit (bouton « Sign up »). Retiens ton nom d'utilisateur,
+    par exemple « monpseudo ».
+ 2. En haut à droite : « + » › « New repository ».
+      - Repository name : place2be
+      - coche « Public » (obligatoire pour l'hébergement gratuit ; seules des données publiques y sont)
+      - clique « Create repository ».
+ 3. Sur la page qui s'affiche, clique le lien « uploading an existing file ».
+ 4. Dézippe Place2BE-mobile.zip sur le PC. Ouvre le dossier et sélectionne TOUT son contenu (les dossiers
+    « data » et « icons » et les fichiers index.html, app.js, core.js, sw.js, manifest.webmanifest…).
+    Glisse-le dans la page GitHub. Attends la fin du chargement (environ 4,5 Mo), puis clique « Commit changes »
+    en bas.
+    Important : il faut déposer le CONTENU du dossier, pas le dossier lui-même. index.html doit être à la racine.
+ 5. Onglet « Settings » du dépôt › menu de gauche « Pages ».
+      - « Build and deployment » › Source : « Deploy from a branch »
+      - Branch : « main », dossier « / (root) » › « Save ».
+ 6. Attends une à deux minutes, puis recharge la page : l'adresse de ton appli s'affiche en haut, du type
+        https://monpseudo.github.io/place2be/
+    Note-la (ou envoie-la-toi par mail ou WhatsApp pour l'ouvrir sur le téléphone).
+
+
+ÉTAPE 2 — INSTALLER L'APPLI SUR LE TÉLÉPHONE (une fois)
+-------------------------------------------------------
+ 1. Sur le téléphone, ouvre l'adresse https://monpseudo.github.io/place2be/ dans Chrome.
+ 2. Chrome propose « Installer l'application ». Sinon : menu ⋮ (en haut à droite) › « Ajouter à l'écran d'accueil »
+    › « Installer ».
+ 3. L'icône Place2BE (épingle rouge) apparaît sur l'écran d'accueil. Ouvre-la une première fois avec Internet : elle
+    se met en mémoire et fonctionnera ensuite hors ligne.
+
+
+ÉTAPE 3 — RÉCUPÉRER TON CARNET SUR LE TÉLÉPHONE (une fois)
+----------------------------------------------------------
+Le plus simple est d'utiliser Google Drive comme dossier d'échange.
+
+ - Sur le PC (Place2BE 2.1) : menu Fichier › « 📱 Synchroniser avec le téléphone… »
+     • « Choisir… » : sélectionne un dossier de ton Google Drive, par exemple « Mon Drive/Place2BE »
+       (avec l'application « Google Drive pour ordinateur », Drive apparaît comme un dossier, souvent G:).
+     • « 🔄 Synchroniser maintenant » : le fichier place2be_sync.json est créé dans ce dossier.
+   Pas de Drive sur le PC ? « 📤 Enregistrer le fichier pour le téléphone… », puis envoie-le-toi (mail, clé USB,
+   drive.google.com…). Le fichier place2be_sync.json fourni avec cette version peut aussi servir tel quel pour
+   ce premier import.
+ - Sur le téléphone : appli Place2BE › 🔄 › « 📥 Importer le fichier du PC », puis choisis place2be_sync.json
+   (dans le sélecteur de fichiers : menu ☰ › Drive › Place2BE).
+   → tes 83 visites, tes zones et la Belgique (ton pays) arrivent.
+
+
+AU QUOTIDIEN
+------------
+En voyage (même sans réseau) :
+ - 🧭 Explorer : cherche ou descends jusqu'au lieu, coche-le (case à gauche), puis « ✈️ Enregistrer ».
+   La date du jour est pré-remplie. Pour un lieu ajouté à un voyage en cours, choisis le séjour dans la liste
+   « 🧳 Séjour » et indique les jours passés ici.
+ - ➕ « Zone non listée ici » en bas d'une liste ajoute une ville ou un quartier.
+ - 🧳 Voyages : par pays ou par année ; ✏️ pour corriger un lieu ou tout un séjour.
+ - 🗺️ Carte : pince pour zoomer, touche une zone pour voir son nom. ⌂ recadre sur tes pays, 🌍 montre le monde.
+ - 🏆 Défis : les 21 sous-régions du monde.
+
+De retour, pour tout remettre en phase :
+ 1. Téléphone : 🔄 › « 📤 Envoyer au PC » › dans le menu de partage, choisis « Drive » › dossier Place2BE ›
+    Enregistrer. (Le chiffre orange sur 🔄 indique le nombre de modifications pas encore envoyées.)
+ 2. PC : Fichier › 📱 Synchroniser › « 🔄 Synchroniser maintenant ».
+ 3. Téléphone : 🔄 › « 📥 Importer le fichier du PC » si tu as aussi saisi ou corrigé des choses sur le PC.
+
+La fusion ne perd rien. Une visite corrigée des deux côtés garde la version la plus récente. Une suppression faite
+d'un côté est appliquée de l'autre et ne revient jamais avec un ancien fichier. Refaire une synchronisation ne crée
+pas de doublon.
+
+
+METTRE L'APPLI À JOUR
+---------------------
+Quand une nouvelle version de Place2BE arrive (nouveau code de l'appli ou nouvelles subdivisions) :
+sur GitHub, dépôt place2be › « Add file » › « Upload files », glisse le nouveau contenu (les fichiers sont
+remplacés), puis « Commit changes ». Le téléphone prend la nouvelle version tout seul après une ou deux ouvertures
+avec Internet. Tes données ne sont pas touchées.
+
+
+EN CAS DE SOUCI
+---------------
+ - « Importer » ne montre pas Drive : dans le sélecteur de fichiers, ouvre le menu ☰ et choisis Drive.
+ - Le partage ne propose pas Drive : le fichier est alors téléchargé dans « Téléchargements » ; dépose-le à la main
+   dans le dossier Drive Place2BE.
+ - Lieux « inconnus, ignorés » à l'import : l'appli est plus ancienne que le PC. Sur le PC, lance
+   « python tools/build_mobile.py », puis redépose le dossier mobile/ sur GitHub.
+ - Effacer les données de l'appli (⚙️ › tout en bas) ne touche pas le PC : il suffit de réimporter son fichier.
